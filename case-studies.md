@@ -52,4 +52,4 @@
 
 ## Complementary experiment — Astra Lean
 
-Astra Lean is an experimental local workflow utility. Existing documentation reports v0.5.0 Studio as user-validated and v0.6.0 host smoke as pending. No controlled token/context reduction, latency, cost or success-rate improvement was recovered. It is not one of the five primary studies.
+[Astra Lean](https://github.com/Elitoow/astra-lean) (`v0.9.0-alpha.1`) is an experimental local-first LLM workflow utility and A/B evaluation harness. Across 5 valid real-inference A/B pairs against GPT-6.3 Astra Medium, Codex Native won 4/5 pairs (always-on MCP/plugin context added token and latency overhead), while targeted local preprocessing (`P09.1 AC`) reduced total tokens by **21.68%** and duration by **22.88%** at identical 10/10 quality. No universal token or quota savings are claimed. It is not one of the five primary studies.

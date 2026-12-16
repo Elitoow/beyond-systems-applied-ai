@@ -12,7 +12,7 @@ The work focuses on defining tasks, connecting tools, inspecting outputs, testin
 4. **Coastal Reality Lab — Procedural Environment Generation**: Blender scene metrics and render timings, with model attribution and human evaluation limitations stated.
 5. **Motion Lab — Technical Tool Evaluation**: practical qualification of 14 creative/video tools and 15 rendered outputs; not 14 LLMs.
 
-**Complementary experiment:** Astra Lean, an experimental local workflow utility. No measured token, context, latency, cost or success-rate improvement is claimed.
+**Complementary experiment:** [Astra Lean](https://github.com/Elitoow/astra-lean) (`v0.9.0-alpha.1`), an experimental local-first workflow & A/B evaluation harness. Across 5 valid real-inference pairs, Codex Native won 4/5 (always-on MCP/plugin overhead), while targeted local preprocessing (`P09.1 AC`) achieved **−21.68% tokens** and **−22.88% latency** at identical 10/10 quality.
 
 ## What I do
 
