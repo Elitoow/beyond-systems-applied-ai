@@ -35,3 +35,7 @@ I define the task and acceptance criteria, coordinate AI-assisted workflows and 
 
 This is the public distribution of Beyond Systems Applied AI Portfolio 1.0. The site contains no project media, private records or third-party assets.
 
+## Project History
+
+- **Public release:** repository created 2026-12-15.
+- **Development and AI assistance:** Most code was generated with AI coding assistants (including Codex, ChatGPT and Claude) under the owner's direction; some parts were written by the owner. Line-by-line authorship is not claimed. Owner's contribution: requirements, technical direction, domain knowledge, testing, quality evaluation, integration and decisions.
